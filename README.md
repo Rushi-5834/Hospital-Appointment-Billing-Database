@@ -85,6 +85,7 @@ transaction handling, and advanced SQL skills. It is suitable for
 - **explain_plan_before.sql** – Query plan before indexing
 - **explain_plan_after.sql** – Query plan after indexing
 - **optimization_notes.md** – Performance tuning explanation
+- **final_database_verification.sql** – Database health check query
 
 ### screenshots/
 
