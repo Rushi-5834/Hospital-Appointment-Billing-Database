@@ -1,0 +1,52 @@
+ENTITIES & RELATIONSHIPS
+
+DEPARTMENTS
+- department_id (PK)
+- department_name
+
+DOCTORS
+- doctor_id (PK)
+- doctor_name
+- department_id (FK)
+
+PATIENTS
+- patient_id (PK)
+- patient_name
+- phone
+
+APPOINTMENTS
+- appointment_id (PK)
+- patient_id (FK)
+- doctor_id (FK)
+- appointment_time
+- status
+
+BILLS
+- bill_id (PK)
+- appointment_id (FK)
+- total_amount
+- status
+
+MEDICAL_SERVICES
+- service_id (PK)
+- service_name
+- service_cost
+
+BILL_SERVICES
+- bill_service_id (PK)
+- bill_id (FK)
+- service_id (FK)
+- quantity
+
+PAYMENTS
+- payment_id (PK)
+- bill_id (FK)
+- amount
+
+RELATIONSHIPS
+- One department → many doctors
+- One doctor → many appointments
+- One patient → many appointments
+- One appointment → one bill
+- One bill → many services
+- One bill → many payments
