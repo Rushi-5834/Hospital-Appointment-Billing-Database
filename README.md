@@ -38,7 +38,7 @@ transaction handling, and advanced SQL skills. It is suitable for
 - **README.md** – Project documentation and execution guide
 
 ### docs/
-- **project_overview.md** – High-level project description
+- **project_summary.md** – High-level project description
 - **er_diagram.txt** – ER diagram (textual representation)
 - **business_rules.md** – Business rules enforced in the database
 - **assumptions.md** – Design assumptions
@@ -55,8 +55,8 @@ transaction handling, and advanced SQL skills. It is suitable for
 - **04_sample_billing.sql** – Bills and payments data
 
 ### procedures/
-- **register_patient.sql** – Patient registration procedure
-- **book_appointment.sql** – Appointment booking procedure
+- **patient_registration.sql** – Patient registration procedure
+- **book_appointments.sql** – Appointment booking procedure
 - **generate_bill.sql** – Bill generation procedure
 - **add_bill_service.sql** – Add services to a bill
 - **process_payment.sql** – Payment processing with validation
@@ -74,8 +74,8 @@ transaction handling, and advanced SQL skills. It is suitable for
 
 ### queries/
 - **basic_queries.sql** – Simple SELECT queries
-- **intermediate_queries.sql** – JOIN-based queries
-- **advanced_reports.sql** – Aggregations and analytical reports
+- **join_queries.sql** – JOIN-based queries
+- **analytics_reports.sql** – Aggregations and analytical reports
 
 ### transactions/
 - **appointment_transaction.sql** – Appointment and billing transaction demo
@@ -84,7 +84,7 @@ transaction handling, and advanced SQL skills. It is suitable for
 ### performance/
 - **explain_plan_before.sql** – Query plan before indexing
 - **explain_plan_after.sql** – Query plan after indexing
-- **optimization_notes.md** – Performance tuning explanation
+- **performance_anyalysis.md** – Performance tuning explanation
 - **final_database_verification.sql** – Database health check query
 
 ### screenshots/
